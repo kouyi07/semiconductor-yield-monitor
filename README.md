@@ -54,6 +54,8 @@ not causes, and time is a possible confounder because failures cluster early.
 - Cpk uses assumed spec limits (baseline mean ± 4σ): s115 1.27, s88 1.14.
   This is not a real capability result.
 
+![SPC chart for s115](docs/spc_115.png)
+
 **Simulated DOE (demonstration only, not real process data).** 2^3 full
 factorial, 3 replicates, made-up etch process. ANOVA: Temperature, Pressure and
 Temperature x Pressure significant (all p < 0.001); Flow and other interactions
