@@ -55,7 +55,7 @@ not causes, and time is a possible confounder because failures cluster early.
   This is not a real capability result.
 
 ![SPC chart for s115](docs/spc_115.png)
-
+ 
 **Simulated DOE (demonstration only, not real process data).** 2^3 full
 factorial, 3 replicates, made-up etch process. ANOVA: Temperature, Pressure and
 Temperature x Pressure significant (all p < 0.001); Flow and other interactions
@@ -63,6 +63,10 @@ not significant (p > 0.17). The interaction means pressure helps mainly at high
 temperature, so I interpret the interaction first. Because I generated the data
 from a known formula, this only checks that the analysis recovers the effects
 I built in.
+
+![Simulated DOE: main effects and interaction plots](docs/doe_simulated.png)
+
+![Simulated DOE: ANOVA table](docs/doe_simulated2.png)
 
 ## Limitations and checks
 - 2008 data from one anonymised process; sensors have no physical meaning.
